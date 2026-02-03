@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SMC AI Trading Assistant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <h1>🧠 SMC AI Trading Assistant</h1>
+            <div class="status" id="status">
+                <span class="status-dot" id="statusDot"></span>
+                <span id="statusText">Connecting...</span>
+            </div>
+        </header>
+
+        <!-- Main Dashboard -->
+        <main class="dashboard">
+            <!-- Trading Card -->
+            <section class="trading-card">
+                <div class="card-header">
+                    <h2>📊 Latest Analysis</h2>
+                    <div class="last-update" id="lastUpdate">No data yet</div>
+                </div>
+                
+                <div class="card-content">
+                    <!-- Symbol and Timeframe -->
+                    <div class="info-row">
+                        <div class="info-item">
+                            <label>Symbol</label>
+                            <div class="value" id="symbol">--</div>
+                        </div>
+                        <div class="info-item">
+                            <label>Timeframe</label>
+                            <div class="value" id="timeframe">--</div>
+                        </div>
+                    </div>
+
+                    <!-- Price and Session -->
+                    <div class="info-row">
+                        <div class="info-item">
+                            <label>Price</label>
+                            <div class="value" id="price">--</div>
+                        </div>
+                        <div class="info-item">
+                            <label>Session</label>
+                            <div class="value" id="session">--</div>
+                        </div>
+                    </div>
+
+                    <!-- Bias -->
+                    <div class="info-row">
+                        <div class="info-item full-width">
+                            <label>Market Bias</label>
+                            <div class="bias-value" id="bias">NEUTRAL</div>
+                        </div>
+                    </div>
+
+                    <!-- Score -->
+                    <div class="info-row">
+                        <div class="info-item full-width">
+                            <label>Setup Score</label>
+                            <div class="score-container">
+                                <div class="score-bar">
+                                    <div class="score-fill" id="scoreFill"></div>
+                                </div>
+                                <div class="score-text" id="score">0/9</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Signal -->
+                    <div class="signal-section">
+                        <label>Trading Signal</label>
+                        <div class="signal" id="signal">NO TRADE</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- System Info -->
+            <section class="system-card">
+                <div class="card-header">
+                    <h2>⚙️ System Status</h2>
+                </div>
+                <div class="card-content">
+                    <div class="system-info">
+                        <div class="info-row">
+                            <div class="info-item">
+                                <label>Server</label>
+                                <div class="value" id="serverStatus">Checking...</div>
+                            </div>
+                            <div class="info-item">
+                                <label>Uptime</label>
+                                <div class="value" id="uptime">0s</div>
+                            </div>
+                        </div>
+                        <div class="info-row">
+                            <div class="info-item full-width">
+                                <label>Last Update</label>
+                                <div class="value" id="lastUpdateTime">Never</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>🤖 SMC + ICT AI Trading Bot | Real-time Analysis Dashboard</p>
+        </footer>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="app.js"></script>
+</body>
+</html>
